@@ -1,0 +1,6 @@
+@dz2_HostAddress = http://localhost:5269
+
+GET {{dz2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
